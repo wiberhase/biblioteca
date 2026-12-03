@@ -1,5 +1,7 @@
 # Biblioteca · Sistema de préstamo de libros
 
+![Laravel 12](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat&logo=laravel&logoColor=white) ![PHP 8.2](https://img.shields.io/badge/PHP_8.2-777BB4?style=flat&logo=php&logoColor=white) ![Breeze](https://img.shields.io/badge/Breeze-FF2D20?style=flat&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
 Aplicación web para gestionar el **préstamo de libros**, desarrollada con **Laravel 12** siguiendo el patrón **MVC**. Incluye registro e inicio de sesión con **Laravel Breeze**, roles de usuario y vistas con **Blade y Tailwind CSS**.
 
 ## Funciones
@@ -18,6 +20,12 @@ Aplicación web para gestionar el **préstamo de libros**, desarrollada con **La
 - MySQL (Eloquent ORM y migraciones)
 
 ## Modelo de datos
+
+```mermaid
+erDiagram
+  USER ||--o{ LOAN : "solicita"
+  BOOK ||--o{ LOAN : "se presta en"
+```
 
 | Modelo | Descripción |
 |---|---|
